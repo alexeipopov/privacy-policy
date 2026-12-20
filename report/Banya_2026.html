@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Баня • Клуб воздуханов — 2026</title>
+<link rel="icon" href="data:,">
+<style>@font-face{font-family:Poster;src:local('Impact');font-weight:900}
+*{box-sizing:border-box}
+:root{--ink:#131813;--panel:#1d241e;--cream:#fff0d0;--yellow:#ffc251;--orange:#ff7447;--line:#3c4538;--dim:#b9bca6;--title:Poster,Impact,'Arial Narrow','Roboto Condensed','Arial Black',system-ui,sans-serif;--body:'Segoe UI',system-ui,sans-serif}
+html{scroll-behavior:smooth;scroll-padding-top:14px}
+body{margin:0;background:var(--ink);color:var(--cream);font:1rem/1.48 var(--body);font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}
+button{color:inherit;border:0;background:none;font:inherit;cursor:pointer;touch-action:manipulation;padding:0;transition:background .16s,transform .16s,border-color .16s,color .16s}
+button:focus-visible,summary:focus-visible{outline:3px solid #fff;outline-offset:3px}
+button:disabled{cursor:default}
+button:hover:not(:disabled){color:var(--yellow)}
+p,h1,h2,h3,blockquote{margin:0}
+.wrap{width:min(90%,1120px);margin-inline:auto}
+.row,header,.brand,.sub,.scores,.scores>div,.linebutton,#metrics,.rankline,nav{display:flex;align-items:center}
+.row,header{justify-content:space-between}
+header{height:74px;border-bottom:1px solid var(--line);gap:20px}
+.brand{font-family:var(--title);font-size:1.55rem;font-weight:900;letter-spacing:.045em;gap:12px}
+.brand span,.brand svg{color:var(--yellow)}
+.brand svg{height:34px;width:38px;transform:rotate(-5deg)}
+.sub{gap:9px;font-size:.92rem;font-weight:600;min-height:44px;color:var(--dim)}
+.info span{border:1.5px solid;border-radius:50%;width:21px;height:21px;line-height:18px;font-size:.87rem}
+.hero{display:grid;grid-template-columns:58% 42%;align-items:center;padding:20px 0 25px;position:relative}
+.period,.by,#pageN,#playerN,.badge,.small,.daytime,.counter,footer{font-weight:750;letter-spacing:.08em;text-transform:uppercase;font-size:.83rem}
+.period{display:flex;align-items:center;gap:11px;color:var(--yellow);letter-spacing:.16em;margin-bottom:24px}
+.period:before{content:'';display:block;width:44px;height:6px;background:repeating-linear-gradient(-60deg,var(--yellow) 0 4px,transparent 4px 7px)}
+h1,h2,h3,.scores b,.member,.result{font:900 2.4rem/.99 var(--title);text-transform:uppercase;letter-spacing:.008em}
+h1{font-size:clamp(4.5rem,8.85vw,7.15rem);line-height:.96;letter-spacing:.002em;transform:skewX(-5deg);transform-origin:left bottom;min-width:0}
+h1 em{display:inline-block;white-space:nowrap}
+em{font-style:normal;color:var(--yellow)}
+.quote{margin-top:24px;font-weight:600;font-size:clamp(1.05rem,1.56vw,1.28rem);line-height:1.35}
+.by{color:var(--dim);margin-top:6px;letter-spacing:.09em}
+#mascot{align-self:center;justify-self:center;width:108%;border-radius:50%}
+.bird{max-width:100%;display:block;transition:transform .28s}
+#mascot:hover .bird{transform:rotate(3deg) scale(1.025)}
+.scores{padding:21px 0;justify-content:space-around;border-block:1px solid var(--line);gap:10px}
+.scores>div{justify-content:center;gap:11px}
+.scores b{font-size:clamp(1.8rem,3vw,2.7rem);color:var(--yellow);white-space:nowrap;line-height:1.14}
+.scores span{font-size:1rem;color:#efe7d2;font-weight:500;line-height:1.2}
+nav{margin:31px 0 0;gap:9px;justify-content:flex-start;flex-wrap:wrap}
+nav button,.linebutton,#metrics button,.answer,.full{background:#242b24;border-radius:7px;min-height:45px;padding:11px 22px;font-size:.98rem;line-height:1.2;font-weight:700}
+nav button[aria-pressed=true],#metrics button[aria-pressed=true],.full,nav button[aria-pressed=true]:hover:not(:disabled),#metrics button[aria-pressed=true]:hover:not(:disabled){background:var(--yellow);color:#181b13}
+.heading{gap:14px;margin:34px 0 22px;align-items:flex-end;flex-wrap:wrap}
+h2{font-size:clamp(2rem,3.55vw,3rem);line-height:1.08;letter-spacing:-.012em}
+.heading p,.dim{color:var(--dim)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tile{position:relative;text-align:left;background:var(--panel);padding:21px 18px 22px;border:1px solid var(--line);border-radius:11px;display:flex;flex-direction:column;align-items:flex-start;gap:12px;--accent:var(--yellow)}
+.tile:hover:not(:disabled){color:var(--cream);background:#262e25;transform:translateY(-3px);border-color:var(--accent)}
+.tile.orange,.orange{--accent:#ff8a59}
+.tile.green,.green{--accent:#b0d477}
+.gold{--accent:var(--yellow)}
+.tile .row{justify-content:flex-start;gap:10px;width:100%}
+.medal{width:53px;height:58px;color:var(--accent);flex-shrink:0;transform:rotate(-6deg)}
+.member{font-size:1.6rem;letter-spacing:0}
+.plus{color:var(--dim);font-size:1.25rem;font-weight:600;margin-left:auto;line-height:1}
+.title{font-size:1.09rem;font-weight:800;line-height:1.22;color:var(--accent);margin-top:2px}
+.hit{line-height:1.44;font-size:1rem;color:#f0e5cf}
+.tile .badge{margin-top:auto;padding-top:6px;font-size:.78rem;color:var(--dim);letter-spacing:.055em}
+footer{margin-top:52px!important;border-top:1px solid var(--line);color:var(--dim);min-height:84px;gap:15px}
+footer .sub{text-transform:none;letter-spacing:0;font-size:.88rem}
+dialog{padding:0;background:#1a211b;border:1px solid #515c45;color:var(--cream);border-radius:17px;width:min(94%,540px);max-height:90dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#040905c9;backdrop-filter:blur(4px)}
+body:has(dialog[open]){overflow:hidden}
+dialog[open]{animation:come .19s ease-out}
+@keyframes come{from{transform:translateY(12px);opacity:.5}to{transform:none;opacity:1}}
+#award[open]{display:flex;flex-direction:column;overflow:hidden}
+#dinner{overflow:auto;overscroll-behavior:contain;padding:32px 32px 24px;scrollbar-width:thin;touch-action:pan-y}
+.x{position:absolute;top:11px;right:11px;background:#282f26;font:400 1.65rem/1 var(--body);height:40px;width:40px;border-radius:50%;display:grid;place-items:center;z-index:2}
+.details{padding:44px 30px 28px}
+.details p{margin-top:15px}
+.details h2{padding-right:22px;font-size:2rem}
+.topcard{display:flex;gap:16px;align-items:center;margin-bottom:20px;padding-right:24px}
+.topcard .medal{width:79px;height:88px}
+.topcard .small{color:var(--accent);margin-bottom:5px}
+.topcard h2{font-size:2.08rem}
+.fact{margin:18px 0 22px;font-weight:600;color:var(--cream);font-size:1.12rem}
+.receipt{color:var(--dim);margin-top:20px}
+.brief{padding:12px 0;gap:5px;border-block:1px dashed #56604f;color:var(--dim);font-size:.87rem;flex-wrap:wrap}
+.brief b{color:var(--accent);font-size:1.05rem}
+.said{border-left:3px solid var(--accent,var(--yellow));margin:15px 0 0;padding-left:14px}
+.said .who{font-weight:700;color:var(--accent,var(--yellow));font-size:.9rem}
+.said small{font-size:.8rem;margin-left:10px;color:var(--dim);font-weight:400}
+.said p{font-size:1.07rem;line-height:1.4;margin-top:3px}
+.navButtons,.turns{gap:16px}
+.navButtons{border-top:1px solid var(--line);padding:13px 22px;flex-shrink:0}
+.linebutton{justify-content:center;border:1px solid #46513e;padding:9px 18px}
+.turns,.conversation,#game{max-width:760px;margin:0 auto}
+.conversation,#game{background:var(--panel);padding:30px;border:1px solid var(--line);border-radius:14px}
+.turns{margin-top:20px}
+.daytime,.counter{color:var(--yellow);margin-bottom:10px}
+.conversation h3{margin-bottom:25px;font-size:1.86rem;line-height:1.1}
+.conversation .said:nth-of-type(even){--accent:#b3d381}
+.endline{margin-top:22px;padding-top:20px;border-top:1px solid #424e3e;font-weight:750;font-size:1.1rem}
+#metrics{gap:6px;flex-wrap:wrap}
+#metrics button{font-size:.92rem;min-height:43px;padding:10px 16px}
+#lead{margin:22px 0}
+#rank{display:grid;grid-template-columns:1fr;gap:7px}
+.rankline{display:grid;grid-template-columns:120px 1fr 78px;gap:12px;min-height:44px;align-items:center;text-align:left;font-weight:bold}
+.track{height:19px;display:flex;background:var(--panel);border-radius:4px;overflow:hidden}
+.track i{display:block;background:#9aae7c;min-width:0}
+.rankline:first-child .track i{background:var(--yellow)}
+.rankline span:last-child{text-align:right;font-size:1.1rem}
+#game blockquote{font-size:clamp(1.35rem,2.4vw,1.85rem);line-height:1.35;font-weight:650;margin:20px 0 26px}
+.answers{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.answer{border:1px solid #4e5e47;min-height:54px}
+.answer:hover:not(:disabled){border-color:var(--yellow)}
+.answer.good{background:#b3d381;color:#171f13}
+.answer.bad{background:#f98360;color:#24140b}
+.answer:disabled:not(.good,.bad){opacity:.6}
+#verdict{margin-top:20px}
+#verdict p{margin-top:7px}
+.full{margin-top:20px}
+.full:hover:not(:disabled){background:#ffde91;color:#121712}
+.result{color:var(--yellow);font-size:4rem;margin-bottom:20px}
+@media(min-width:1450px){.hero{padding-block:26px}}
+@media(max-width:1050px){.grid{grid-template-columns:1fr 1fr}.scores>div{flex-direction:column;gap:4px}.tile{padding:21px}.hero{padding-block:34px}.period{margin-bottom:16px}.quote{margin-top:18px}}
+@media(max-width:730px){.wrap{width:91%}header{height:58px}.brand{font-size:1.25rem;gap:8px}.brand svg{width:29px;height:27px}.sub{font-size:.82rem}.hero{padding:24px 0 20px;display:flex;flex-wrap:wrap;justify-content:center;text-align:center}.intro{display:contents}.period{order:1;justify-content:center;width:100%;font-size:.76rem;letter-spacing:.12em;margin-bottom:13px}.period:before{display:none}h1{order:2;font-size:clamp(3.35rem,12.8vw,5.25rem);width:100%;line-height:.96;transform-origin:center}#mascot{order:3;width:min(78%,325px);margin-block:5px 0}.quote{order:4;width:100%;margin-top:5px;font-size:1.02rem;text-wrap:balance}.by{order:5;font-size:.74rem;margin-top:4px}.scores{padding:15px 0;gap:3px}.scores b{font-size:clamp(1.55rem,6.65vw,2rem)}.scores span{font-size:.82rem}.scores>div{gap:4px;flex:1}nav{margin-top:21px;display:grid;grid-template-columns:1fr 1.34fr 1fr .8fr;gap:5px}nav button{padding:11px 3px;font-size:.91rem;min-height:44px}
+.heading{margin:25px 0 17px;gap:6px}.heading p{font-size:.93rem}.grid{gap:11px}.tile{padding:15px;gap:8px}.tile .row{gap:10px}.member{font-size:1.5rem}.medal{width:46px;height:50px}.title{font-size:1.08rem}.tile .badge{padding-top:7px}.conversation,#game{padding:21px}.rankline{grid-template-columns:88px 1fr 40px;gap:8px}.rankline span:last-child{font-size:1rem}.track{height:14px}#metrics{display:grid;grid-template-columns:1fr 1fr}#metrics button{padding:9px 5px;font-size:.9rem}.answer{padding:12px 5px}.details{padding:36px 22px 26px}#dinner{padding:26px 19px 22px}.topcard{gap:10px;padding-right:30px}.topcard .medal{width:56px;height:69px}.topcard h2{font-size:1.69rem}.topcard .small{font-size:.78rem}.fact,.said p{font-size:1rem}.brief{font-size:.8rem}.brief b{font-size:.93rem}.navButtons{padding:11px 16px}.x{top:9px;right:9px}.linebutton{padding:9px 14px}footer{min-height:72px;margin-top:34px!important;letter-spacing:.04em}}
+@media(max-width:545px){.grid{grid-template-columns:1fr}.tile{display:grid;grid-template-columns:50px 1fr 22px;gap:7px 13px;padding:17px}.tile .row{display:contents}.tile .medal{grid-row:1/3;grid-column:1;align-self:center}.tile .member{grid-column:2;grid-row:1}.tile .plus{grid-column:3;grid-row:1/3;align-self:center;margin:0}.tile .title{grid-column:2;grid-row:2;margin:0;font-size:1rem}.tile .hit,.tile .badge{grid-column:1/-1}.tile .hit{padding-top:4px}.tile .badge{font-size:.75rem}.heading h2{font-size:1.86rem}}
+@media(max-width:370px){nav button{font-size:.79rem}.scores span{font-size:.72rem}.brand{font-size:1.14rem}.brief{gap:8px}.period{font-size:.73rem}}
+@media(max-width:730px){.topcard>div{min-width:0}.topcard h2{font-size:clamp(1.13rem,5.7vw,1.69rem);overflow-wrap:anywhere}.member{font-size:clamp(1.2rem,6vw,1.5rem)}.tile{min-width:0}.title{overflow-wrap:anywhere}#game h3{font-size:clamp(1.43rem,6vw,2rem);line-height:1.13}}
+@media(max-width:370px){.topcard .medal{width:44px}.topcard{gap:7px}.brand{gap:5px}.brand svg{width:22px}.info{gap:4px}header{gap:6px}.member{font-size:1.16rem}.tile{padding:14px;column-gap:9px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+</style></head>
+<body>
+<header class="wrap"><div class="brand"><svg viewBox="0 0 42 38" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 18H34L30 35H9ZM6 25H32M12 12Q15 9 12 6T13 1M21 12Q24 9 21 6T22 1M30 12Q33 9 30 6T31 1"/></svg>БАНЯ <span>/</span> 2026</div>
+<button class="sub info" data-about>Как считали <span>?</span></button></header>
+<main class="wrap">
+<section class="hero"><div class="intro">
+<p class="period">19 сентября — 20 декабря</p>
+<h1>Клуб<br><em>воздуханов</em></h1>
+<p class="quote">«Баня остынет пока вы воздух гоняете»</p><p class="by">Лёха, 16 октября</p></div>
+<button id="mascot" data-award="0" aria-label="Открыть награду Воробья"><svg viewBox="0 0 540 422" class="bird" aria-hidden="true">
+<defs>
+<path id="star" d="M0-15L4-5L15-4L7 3L9 14L0 8L-10 14L-7 3L-15-4L-4-5Z"/>
+<g id="leaf" stroke="#151b17" stroke-width="4" stroke-linejoin="round"><path fill="#9ba86b" d="M1 0Q-32-21-19-42L-16-40L-13-52L-10-49L-5-66L6-54L8-58L13-46L16-49Q36-17 1 0Z"/><path d="M1 3L-3-50M0-20L11-35M-1-26L-13-36" fill="none" stroke-width="2.7"/></g>
+<g id="birch" stroke="#121912" stroke-width="4">
+<path d="M-1 48Q9-26-10-99M0 43Q-6-44-44-67M1 32Q8-22 49-64" fill="none"/>
+<use href="#leaf" transform="translate(-8 -91) rotate(-8)"/>
+<use href="#leaf" transform="translate(-34 -65) rotate(-30)"/>
+<use href="#leaf" transform="translate(-1 -62) rotate(21)"/>
+<use href="#leaf" transform="translate(36 -61) rotate(35)"/>
+<use href="#leaf" transform="translate(-28 -38) rotate(-62)"/>
+<use href="#leaf" transform="translate(23 -34) rotate(67)"/>
+<use href="#leaf" transform="translate(-2 -29) rotate(-13)"/>
+<use href="#leaf" transform="translate(1 5) rotate(44)"/>
+<use href="#leaf" transform="translate(-2 6) rotate(-62)"/>
+</g>
+<filter id="inkgrain"><feTurbulence baseFrequency="0.47" type="fractalNoise" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
+<clipPath id="cropEmblem"><circle cx="269" cy="214" r="177"/></clipPath>
+</defs>
+<circle cx="269" cy="214" r="176" fill="#ed5d32" stroke="#ffb747" stroke-width="3"/>
+<circle cx="269" cy="214" r="167" fill="none" stroke="#302315" stroke-width="2.7"/>
+<g fill="#ffc047"><use href="#star" transform="translate(413 59) rotate(13) scale(.8)"/><use href="#star" transform="translate(66 257) rotate(-13)"/><use href="#star" transform="translate(486 291) rotate(10) scale(.76)"/><use href="#star" transform="translate(116 79) scale(.52)"/></g>
+<g stroke="#ffda86" fill="none" stroke-width="4.3" stroke-linecap="round">
+<path d="M85 117L110 132M81 148L95 150M457 94L470 77M471 107L497 93M480 120L503 121M455 319L473 329M447 329L452 339"/>
+</g>
+<g fill="none" stroke="#141812" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(391 247) rotate(31)"><path d="M-7 12L-11 110H10L7 8Z" fill="#de9142"/><use href="#birch"/><path fill="#f3c664" d="M-14 3H14V26H-14Z"/><path stroke-width="3" d="M-13 12H12M-13 19H12"/></g>
+<path d="M183 231Q137 284 88 300L135 307L75 354L174 347L121 381L244 353L269 254Z" fill="#74352a"/>
+<path d="M101 341L176 318L132 367L204 330" fill="#a65131" stroke-width="4"/>
+<path d="M214 185Q139 207 126 279L146 264Q121 350 201 374Q249 414 319 375Q413 351 369 242Q356 209 321 193Z" fill="#7b392b"/>
+<path d="M246 213Q305 199 342 239Q384 287 344 345Q297 414 216 361Q172 333 195 257Z" fill="#f7e6be"/>
+<path d="M212 289Q216 303 228 306Q218 324 232 342Q249 367 285 378Q207 381 184 332Z" stroke="none" fill="#c09262"/>
+<path d="M347 235Q364 230 379 214L398 220Q421 224 407 255Q393 297 354 294L330 272" fill="#773627"/>
+<path d="M358 267Q384 278 405 241M371 247Q383 253 396 234" stroke-width="4"/>
+<path d="M208 229Q167 226 154 173L169 178L159 163Q176 77 259 87Q337 80 350 164L340 163L354 190L342 191Q344 237 289 261L279 254L266 276L252 261Q211 265 197 243L209 244Z" fill="#a65331"/>
+<path d="M195 181Q194 196 206 202Q197 210 203 216Q220 236 248 219L272 227L289 202Q307 229 326 207L339 182Q335 154 305 146Q260 164 195 156Z" fill="#f8eaca" stroke="none"/>
+<path d="M181 156Q207 205 246 189L276 193L268 219L302 222Q297 246 272 255L262 247L254 264Q246 239 223 239L232 235Q205 223 189 210L218 209L174 186Z" fill="#151912" stroke="none"/>
+<path d="M179 155L266 176L273 186L280 175L341 154L333 182Q327 207 301 197L277 187L268 191Q243 219 205 189Z" fill="#111713" stroke-width="4.5"/>
+<path d="M211 170L232 177M304 178L319 171" stroke="#f8e5bc" stroke-width="4.6"/>
+<path d="M262 190Q277 179 292 189L324 207L302 215L284 234Q261 227 256 205L239 197Z" fill="#ffb444" stroke-width="5.6"/>
+<path d="M253 201Q276 217 316 209L289 229Q268 221 253 201Z" fill="#eb652a" stroke-width="4.8"/>
+<path d="M241 198Q255 213 274 210M280 194L285 194" stroke-width="4"/>
+<g transform="rotate(-8 248 128)">
+<path d="M229 52C194 16 257 1 258 27Q257 46 242 52" stroke="#151913" stroke-width="14"/><path d="M229 52C194 16 257 1 258 27Q257 46 242 52" stroke="#eed9ad" stroke-width="6"/>
+<path d="M163 119Q184 56 216 44Q241 31 261 48Q298 72 325 124Q351 136 355 167Q344 177 325 167Q269 135 157 166Q120 157 163 119Z" fill="#f3deb3"/>
+<path d="M156 147Q179 126 211 125Q293 114 347 154L353 166Q265 129 154 162Z" fill="#bd9466" stroke="none"/>
+<path d="M225 47Q197 80 192 127M251 49Q287 74 298 133M156 153Q244 121 341 160" stroke-dasharray="6 6" stroke-width="3.5"/>
+<use href="#star" stroke-width="3.2" fill="#e6572e" transform="translate(244 91) scale(1.33)"/>
+</g>
+<g transform="translate(182 237) rotate(-19)">
+<path d="M-7 22H8V100H-7Z" fill="#d88a39"/>
+<rect x="-33" y="-58" width="66" height="90" rx="31" fill="#ffc650"/>
+<path d="M-28-39H-6M-32-25H-6M-31-10H-6M-29 5H-6M6-39H28M6-25H32M6-10H31M6 5H29" stroke-width="7.5"/>
+<path d="M-44-16V3Q-43 47 0 47Q44 46 44 3V-16" stroke-width="9"/>
+<path d="M-44-16V3Q-43 47 0 47Q44 46 44 3V-16" stroke="#ddb273" stroke-width="3.5"/>
+</g>
+<path d="M149 255Q143 283 186 277Q213 261 226 279Q230 289 222 294Q242 317 217 325Q216 345 184 337Q114 321 135 272Z" fill="#a4512e"/>
+<path d="M160 300Q184 303 220 294M171 317Q203 325 223 310" stroke-width="4.5"/>
+<path d="M245 304L253 310L260 303M292 285L300 292L306 286M276 332L283 338L290 331" stroke="#b88d5b" stroke-width="3.5"/>
+</g>
+<g fill="#fff1d2" fill-rule="evenodd">
+<path d="M111 273Q66 254 80 222Q103 178 55 163Q81 186 62 218Q38 261 111 273M461 284Q504 242 479 218Q457 191 497 171Q440 186 461 226Q481 249 461 284"/>
+<path d="M442 106Q417 82 430 65T435 34Q462 49 443 76Q432 90 442 106" opacity=".8"/>
+</g>
+<g clip-path="url(#cropEmblem)" style="mix-blend-mode:multiply" opacity=".23"><rect x="50" y="12" width="430" height="402" filter="url(#inkgrain)"/></g>
+</svg>
+</button>
+</section>
+<div class="scores"><div><b>8</b><span>мужиков</span></div><div><b>1 344</b><span>сообщения</span></div><div><b>190</b><span>голосовух</span></div><div><b aria-label="50 минут 47 секунд">50:47</b><span>в эфире</span></div></div>
+<nav aria-label="Итоги года">
+<button data-tab="awards" aria-pressed="true">Ачивки</button><button data-tab="table" aria-pressed="false">Пиздометр</button><button data-tab="lines" aria-pressed="false">Цитаты</button><button data-tab="quiz" aria-pressed="false">Квиз</button>
+</nav>
+<section id="awards">
+<div class="row heading"><h2>Каждому <em>по заслугам</em></h2><p>Жми на карточку, там пруфы.</p></div>
+<div class="grid" id="roster"></div>
+</section>
+<section id="table" hidden>
+<div class="row heading"><h2>Кто больше <em>напиздел</em></h2></div>
+<div id="metrics" role="group" aria-label="Показатель"><button data-key="total" aria-pressed="true">Сообщения</button><button data-key="voice" aria-pressed="false">Голосовые</button><button data-key="night" aria-pressed="false">После полуночи</button><button data-key="media" aria-pressed="false">Фото и видео</button></div>
+<p id="lead" class="dim"></p>
+<div id="rank"></div>
+</section>
+<section id="lines" hidden>
+<div class="row heading"><h2>Золотой <em>базар</em></h2></div>
+<div class="conversation" id="conversation" aria-live="polite"></div>
+<div class="row turns"><button id="prev" class="linebutton">Назад</button><b id="pageN"></b><button id="next" class="linebutton">Дальше</button></div></section>
+<section id="quiz" hidden>
+<div class="row heading"><h2>Кто это <em>спизданул?</em></h2></div>
+<div id="game" aria-live="polite"></div>
+</section>
+</main>
+<footer class="wrap row"><span>БАНЯ · MAX · 2026</span><button class="sub" data-about>Что вошло в отчёт</button></footer>
+<dialog id="award" aria-labelledby="awardTitle"><button class="x" aria-label="Закрыть награду">×</button><div id="dinner" aria-live="polite"></div><div class="row navButtons"><button id="prevPlayer" class="linebutton">Назад</button><b id="playerN"></b><button id="nextPlayer" class="linebutton">Дальше</button></div></dialog>
+<dialog id="about" aria-labelledby="details"><button class="x" aria-label="Закрыть описание">×</button><div class="details"><h2 id="details">Откуда <em>дровишки</em></h2>
+<p>Из чата «Баня» в MAX. Лёха создал его 19 сентября 2026 года. Последняя реплика в отчёте — 20 декабря в 00:23. Время красноярское.</p>
+<p>За 46 дней с перепиской набралось 1 344 сообщения. Вложения и пересылки учтены, девять служебных записей пропущены. «Комар» и «Комар Раб» — один Юра.</p>
+<p>Ночными считали сообщения с 00:00 до 05:59. Длину голосовых сложили по таймерам MAX. Сами записи не слушали. Несколько картинок или видео в одной реплике засчитаны один раз.</p>
+<p>Цитаты из чата даны фрагментами, без исправления мата и орфографии. Подколы и названия наград придуманы для отчёта. В квизе пять случайных цитат. Результаты никуда не уходят.</p></div></dialog>
+<script>
+const gang=[
+ {name:'Воробей',title:'Его Воробейшество',icon:'mic',total:310,voice:129,sec:2295,night:29,days:33,media:4,
+   badge:'129 голосовух',hit:'38 минут 15 секунд в эфире. Андрюх, у тебя семь слушателей. Хоть один подписался добровольно?',
+   receipt:'На Андрюху пришлось 68 % всех голосовых. Остальные семеро нахуя-то тоже записали 61.',
+   q:[['Лёха','6 ноября','У Андрюхи уже есть звание. "Его воробейшество"'],['Воробей','12 декабря','Я воздух не вожу']]},
+ {name:'Пупс',title:'Рано съебались',icon:'moon',total:261,voice:5,sec:144,night:82,days:28,media:6,
+   badge:'82 ночных сообщения',hit:'В 04:07 Пупс охуел, что все рано разъехались. В 04:17 уже планировал утреннюю баню.',
+   receipt:'За одну ночь 13 декабря Пупс настрочил 40 сообщений. Серёга за весь год — 30.',
+   q:[['Пупс','04:07','Вы че так рано разьехались'],['Пупс','04:07','Еще можно часа 4 пить'],['Пупс','04:17','Завтра банька с утра']]},
+ {name:'Лёха',title:'Хотел сэкономить время',icon:'key',total:261,voice:0,sec:0,night:15,days:38,media:23,
+   badge:'261 сообщение · 0 голосовых',hit:'Создал чат, чтоб каждому не писать. Сам написал 261 раз. Заебись сэкономил, Лёх.',
+   receipt:'На связи 38 из 46 активных дней. Больше всех. Человек пришёл сюда поменьше писать.',
+   q:[['Лёха','19 сентября · 12:12','Короче чтобы отдельно не писать.'],['Лёха','16 октября · 15:17','Баня остынет пока вы воздух гоняете']]},
+ {name:'Бухарь',title:'Пьяный избирком',icon:'vote',total:225,voice:14,sec:137,night:44,days:27,media:28,
+   badge:'2 опроса · 52 реплики с «?»',hit:'Вынес на голосование, во сколько сегодня идти в баню. Победило 23:59. На «сегодня» осталась минута, блядь.',
+   receipt:'20 ноября проголосовали пятеро. Двое за 21:00, трое за 23:59. Явка есть. Осталось выяснить, кто явится.',
+   q:[['Бухарь','13:38','Юр, такого варианта нету в голосовании. Переголосуй пожалуйста'],['Бухарь','15:04','Ребят, ну и че мы голосовать будем? Или так и будем в вафельную трубочку свистеть?']]},
+ {name:'Комар',title:'Съебался. Не вышло.',icon:'door',total:97,voice:28,sec:250,night:13,days:23,media:10,
+   badge:'2 аккаунта · 1 Комар',hit:'Ушёл искать другую компанию. Через восемь дней в той же бане, с теми же мудаками, только с другого аккаунта.',
+   receipt:'27 ноября «Комар Раб» вышел из чата. 5 декабря Лёха добавил «Комара». Суп всё ещё под вопросом.',
+   q:[['Комар','31 октября','Надо искать другую компанию в другую группу переходить . с вами суп не сваришь'],['Бухарь','27 ноября','А почему Юр вышел из бани?'],['Бухарь','17:09','Точнее из чата?']]},
+ {name:'Артур',title:'Нотариус по очкам',icon:'judge',total:84,voice:4,sec:39,night:30,days:20,media:19,
+   badge:'Юрконсультация в 00:17',hit:'Посреди ночи проверил, имеет ли Андрюха право проиграть в карты Володино очко. Без доверенности — хуй там.',
+   receipt:'В ночь на 20 декабря Артур спасал чужую недвижимость. Орфография нотариуса сохранена.',
+   q:[['Артур','00:17','Володя, он пытался твое очко в карты проиграть. Мы ему сказали что нельзя проиграть что тебе не принадлежит. Он говорит что дома под камином довеность. Мы что то не знаем?']]},
+ {name:'Белый',title:'Не туда, бля',icon:'mail',total:76,voice:10,sec:182,night:2,days:21,media:7,
+   badge:'Две реплики за минуту',hit:'Саня, хуй знает, кто тебя там ждал. Но 25 сентября в 21:29 вся баня знала, что ты выехал.',
+   receipt:'Хорошо, что первым сообщением был текст, Сань.',
+   q:[['Белый','21:29','Ну все , выехал. Ждешь меня?)'],['Белый','21:29','Бля, не туда скинул']]},
+ {name:'Серёга',title:'МЧС по Володе',icon:'storm',total:30,voice:0,sec:0,night:1,days:11,media:4,
+   badge:'30 сообщений · 0 голосовых',hit:'Объявил штормовое. Через десять минут вычислил, откуда дует. Из Володи, блядь.',
+   receipt:'18 декабря. Володь, закройся, мы замёрзли.',
+   q:[['Серёга','12:05','К вечеру штормовое будет'],['Серёга','12:15','До завтра ветер только Володя будет гонять'],['Воробей','12:25','Ну значит должно без проешествий , этот сквозняк на крайняк заткнем']]}
+];
+const hits=[
+['Первый день. Уже наебали','19 сентября',[[2,'12:12','Короче чтобы отдельно не писать. Сегодня баня после 5, кто хочет приезжайте.'],[6,'12:22','Телки будут?'],[5,'12:43','Расходимся, нас наебали, там нет нихуя....'],[2,'12:44','Блять, раскусили']],'От открытия чата до раскрытия наебалова — 31 минута.'],
+['Стол ни в чём не виноват','16 октября',[[1,'22:02','Ну какой стол?'],[0,'22:02','Второй'],[1,'22:03','Блять второй же самый чмошный'],[0,'22:04','Это когда ты за ним']],'У стола есть алиби.'],
+['Урок русского языка','20 ноября',[[0,'08:50','Ни я это придумал и не мне это исправлять'],[3,'08:52','Андрющ, правильно пишется нЕ я это придумал..'],[0,'08:53','Володя правильно пишется , иди нахуй долбаеб душный'],[1,'08:55','Андрюх Андрюх ты че такой агрессивный с утра']],'Володя исправил одну букву. Андрюха — направление движения Володи.'],
+['Вся власть народу','20 ноября',[[1,'13:21','Давайте коллегиально примем решение во сколько будет баня'],[2,'13:25','Я коллегиально решил когда я туда поеду'],[3,'13:30','Давайте коллегиально голосовать на какое время баня сегодня!?']],'Вариант «в 23:59» победил со счётом 3:2.'],
+['Сложный выбор','13 декабря',[[4,'04:01','Ехать или нет'],[5,'04:02','Трахать или нет'],[4,'04:02','Иду)'],[5,'04:02','Ой, не в ту группу отправил....']],'Юра, главное, что ты успел ответить.'],
+['Две путёвки','13 декабря',[[2,'04:13','Пацаны погнали в баньку'],[0,'04:14','Поцики мы на Бали погнали'],[1,'04:15','Вы реально в эйфории?'],[1,'04:15','До скольки она работает?']],'Маршрут согласован. Никто ни хуя не понял.']
+];
+const questions=[
+['Я могу и медведей трахать, если надо',6,'17 октября · 14:41','Сань, нам пока только дрова нужны.'],
+['Погоняли воздух, пора и поработать',2,'6 ноября · 13:24','Первый рабочий созвон к обеду закончили.'],
+['Выходные надо проводить ярко, а иначе зачем работать?',1,'20 ноября · 08:45','В 04:07 этот человек ещё на выходных.'],
+['Андрющ, ты не боишься что тебя сквозняк в форточку может сдуть?',3,'18 декабря · 13:02','Техника безопасности при работе с Воробьём.'],
+['Я не воздухан)',7,'20 ноября · 17:10','Сам выдал себе справку.'],
+['Столько денег туда отнёс ) мог уже свой рок открыть ))',4,'11 декабря · 17:52','Бизнес-план для Володи.'],
+['Так хули воздуханы поток не хилый создают что маленькой птички не удержаться',0,'6 ноября · 13:45','Сам себя и спалил, птичка.'],
+['Кстати, давайте еще володю с группы выгоним нахуй.',5,'13 декабря · 03:21','Через минуту автор уточнил «Так просто, без объяснения...»']
+];
+
+'use strict';
+const $=q=>document.querySelector(q);
+const icons={
+ mic:'<rect x="22" y="12" width="17" height="28" rx="8.5"/><path d="M16 28v3a14.5 14.5 0 0 0 29 0v-3M30.5 46v7M23 53h15M23 20h5M23 26h5M23 32h5M34 20h4M34 26h4M34 32h4"/>',
+ moon:'<path d="M33 14C8 13 6 46 27 49Q41 52 48 36C31 42 21 24 33 14Z"/><path d="M43 13l1.5 7 6.5 2-6.5 1L43 31l-2-8-6-1 6-2Z" fill="#141914"/>',
+ key:'<rect x="10" y="20" width="41" height="27" rx="4"/><path d="M17 27h1m6 0h1m6 0h1m6 0h1m5 0h1M17 34h1m6 0h1m6 0h1m6 0h1m5 0h1M21 41h19M30 19v-5l7-1"/>',
+ vote:'<path d="M14 30l-3 6v11h39V36l-3-6M21 31h19M11 36h39M18 18l19-7 6 15-12 5h-8Z"/><path d="M26 21l4 2 4-6"/>',
+ door:'<path d="M33 14H16v33h17M16 14l13 5v32l-13-4ZM25 34v1M34 35h9q9-1 6-10M40 29l-6 6 6 6"/>',
+ judge:'<path d="M36 15l10 10-13 13-10-10ZM34 13l14 14M21 26l14 14M29 34L14 49l-4-4 15-15M30 50h20l-3-5H33ZM18 17l-3-4M23 15V9M13 21H8"/>',
+ mail:'<rect x="11" y="19" width="39" height="27" rx="3"/><path d="M12 21l19 14 18-14M12 44l12-12M49 44L37 32"/><path d="M39 10l11 11M39 21l11-11" stroke="#151b17" stroke-width="6"/><path d="M39 10l11 11M39 21l11-11" stroke="currentColor" stroke-width="2.7"/>',
+ storm:'<path d="M20 33h-2c-10-1-8-15 1-15 3-10 19-9 20 1 11-2 15 13 3 14h-5M31 22L20 39h9l-3 13 15-19h-9l3-11Z"/>'
+};
+const styleOf=i=>['gold','orange','green','gold','orange','green','gold','orange'][i];
+const medal=k=>'<svg aria-hidden="true" class="medal" viewBox="0 0 62 70"><path d="M11 44L7 67L25 61L44 69L53 45" fill="currentColor" stroke="#151913" stroke-width="2"/><path d="M31 1L41 6L53 9L55 20L61 30L55 42L53 52L42 55L31 61L20 56L9 52L6 41L1 30L7 20L9 9L20 6Z" fill="#181e17" stroke="currentColor" stroke-width="2"/><circle cx="31" cy="31" r="25" fill="currentColor"/><g stroke="#151b17" fill="none" stroke-width="3.3" stroke-linecap="round" stroke-linejoin="round" transform="translate(5 4) scale(.85)">'+icons[k]+'</g></svg>';
+const speech=(who,when,what)=>'<div class="said"><div class="who">'+who+'<small>'+when+'</small></div><p>'+what+'</p></div>';
+$('#roster').innerHTML=gang.map((p,i)=>'<button data-award="'+i+'" class="tile '+styleOf(i)+'" aria-label="'+p.name+' — '+p.title.replace(/\.$/,'')+'. Показать пруфы"><span class="row">'+medal(p.icon)+'<span class="member">'+p.name+'</span><span class="plus">＋</span></span><span class="title">'+p.title+'</span><span class="hit">'+p.hit+'</span><span class="badge">'+p.badge+'</span></button>').join('');
+const dlg=$('#award');
+let player=0;
+function give(i){
+  player=(i+gang.length)%gang.length;
+  const p=gang[player];
+  $('#dinner').className=styleOf(player);
+  $('#dinner').innerHTML='<div class="topcard">'+medal(p.icon)+'<div><div class="small">'+p.name+'</div><h2 id="awardTitle">'+p.title+'</h2></div></div><div class="brief row"><span>Всего <b>'+p.total+'</b></span><span>Голосовых <b>'+p.voice+'</b></span><span>Ночью <b>'+p.night+'</b></span></div><p class="fact">'+p.hit+'</p>'+p.q.map(q=>speech(...q)).join('')+'<p class="receipt">'+p.receipt+'</p>';
+  $('#playerN').textContent=(player+1)+' / 8';
+  if(!dlg.open)dlg.showModal();
+  $('#dinner').scrollTop=0;
+}
+$('#prevPlayer').onclick=()=>give(player-1);
+$('#nextPlayer').onclick=()=>give(player+1);
+document.body.addEventListener('click',e=>{
+  let button=e.target.closest('button');
+  if(!button)return;
+  if(button.hasAttribute('data-award'))give(+button.dataset.award);
+  if(button.hasAttribute('data-about'))$('#about').showModal();
+  if(button.classList.contains('x'))button.closest('dialog').close();
+});
+for(let d of document.querySelectorAll('dialog'))d.onclick=e=>{
+  if(e.target!==d)return;
+  let r=d.getBoundingClientRect();
+  if(e.clientX<r.left||e.clientX>r.right||e.clientY>r.bottom||e.clientY<r.top)d.close();
+};
+const notes={total:'Лёха и Пупс поделили второе место. У обоих по 261 сообщению. Лёх, одно «бля» — и серебро было бы твоё.',voice:'Воробей наговорил 38:15. Все остальные вместе — 12:32. Андрюх, выдай мужикам рекламную паузу.',night:'С полуночи до шести утра написали 216 сообщений. Из них 82 — Пупс. Ещё бы, время-то детское.',media:'В чате 101 сообщение с фото или видео. У Бухаря 28. Есть кому снимать, пока Андрюха озвучивает.'};
+function rank(key){
+ const sorted=gang.map((p,i)=>[i,p[key]]).sort((a,b)=>b[1]-a[1]);
+ $('#lead').textContent=notes[key];
+ $('#rank').innerHTML=sorted.map(([i,n])=>'<button class="rankline" data-award="'+i+'" aria-label="'+gang[i].name+' · '+n+'. Показать ачивку"><span>'+gang[i].name+'</span><span class="track"><i style="width:'+100*n/sorted[0][1]+'%"></i></span><span>'+n+'</span></button>').join('');
+}
+$('#metrics').onclick=e=>{let b=e.target.closest('button');if(!b)return;$('#metrics').querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el===b)));rank(b.dataset.key)};
+let pos=0;
+function talk(i){
+  pos=(i+hits.length)%hits.length;
+  let [title,date,lines,tail]=hits[pos];
+  $('#conversation').innerHTML='<p class="daytime">'+date+'</p><h3>'+title+'</h3>'+lines.map(([j,t,m])=>speech(gang[j].name,t,m)).join('')+'<p class="endline">'+tail+'</p>';
+  $('#pageN').textContent=(pos+1)+' / '+hits.length;
+}
+$('#prev').onclick=()=>talk(pos-1);$('#next').onclick=()=>talk(pos+1);
+const shuffle=a=>{let list=a.slice();for(let i=list.length-1;i>0;i--){let j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]]}return list};
+const play=$('#game');
+let pack=[],idx=0,score=0,chosen=false;
+function start(){
+  pack=shuffle(questions).slice(0,5);idx=0;score=0;ask()
+}
+function ask(){
+  chosen=false;
+  const [q,id]=pack[idx];
+  const options=shuffle([id,...shuffle(gang.map((_,i)=>i).filter(i=>i!==id)).slice(0,3)]);
+  play.innerHTML='<div class="row counter"><span>Вопрос '+(idx+1)+' из 5</span><span>Угадано · '+score+'</span></div><blockquote>«'+q+'»</blockquote><div class="answers">'+options.map(j=>'<button class="answer" data-id="'+j+'">'+gang[j].name+'</button>').join('')+'</div><div id="verdict"></div>';
+}
+const results=['Ты вообще в тот чат зашёл?','Один угадал. Свой, что ли?','Ты в бане был, а в чате походу нет.','В теме. Но две голосовухи промотал.','Почти всё помнишь. Подозрительно.','Ебать у тебя память. Ты точно с ними пил?'];
+function finish(){
+  play.innerHTML='<p class="result">'+score+' / 5</p><h3>'+results[score]+'</h3><button class="full" id="restart">Ещё пять</button>';
+}
+play.onclick=e=>{
+  let b=e.target.closest('button');if(!b)return;
+  if(b.id==='restart'){start();return}
+  if(b.id==='moreQ'){if(++idx>=pack.length)finish();else ask();return}
+  if(chosen||!b.hasAttribute('data-id'))return;
+  chosen=true;
+  const [q,id,d,comment]=pack[idx],ok=+b.dataset.id===id;
+  if(ok)score++;
+  play.querySelectorAll('.answer').forEach(x=>{x.disabled=true;if(+x.dataset.id===id)x.classList.add('good');else if(x===b)x.classList.add('bad')});
+  play.querySelector('.counter span:last-child').textContent='Угадано · '+score;
+  $('#verdict').innerHTML='<b>'+(ok?'В точку! ':'Хуй там. Это ')+gang[id].name+' · '+d+'</b><p>'+comment+'</p><button class="full" id="moreQ">'+(idx===4?'Мой результат':'Следующая цитата')+'</button>';
+};
+document.querySelectorAll('[data-tab]').forEach(b=>b.onclick=()=>{
+  document.querySelectorAll('[data-tab]').forEach(el=>{el.setAttribute('aria-pressed',String(el===b));$('#'+el.dataset.tab).hidden=el!==b});
+  if(innerWidth<740||$('nav').getBoundingClientRect().top>innerHeight*.42)$('nav').scrollIntoView({block:'start'});
+});
+document.addEventListener('keydown',e=>{
+ let dir=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!dir)return;
+ if(dlg.open)give(player+dir);else if(!$('#lines').hidden&&!$('#about').open)talk(pos+dir);
+});
+function swipe(el,cb){
+ let x,y;
+ el.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+ el.addEventListener('touchend',e=>{let dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(dy)*1.6)cb(dx<0?1:-1)},{passive:true})
+}
+swipe($('#dinner'),n=>give(player+n));swipe($('#conversation'),n=>talk(pos+n));
+rank('total');talk(0);start();
+function fitCover(){
+  const h=$('h1'),word=h.querySelector('em');
+  h.style.fontSize='';
+  const ratio=h.clientWidth*.965/word.offsetWidth;
+  if(ratio<1)h.style.fontSize=parseFloat(getComputedStyle(h).fontSize)*ratio+'px';
+}
+fitCover();
+if(document.fonts) document.fonts.ready.then(fitCover);
+window.addEventListener('resize',fitCover);
+
+</script></body></html>
